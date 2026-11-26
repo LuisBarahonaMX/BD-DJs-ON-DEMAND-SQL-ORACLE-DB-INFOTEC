@@ -1,0 +1,50 @@
+SQL> -- =====================================================
+SQL> -- PROYECTO: DJs on Demand
+SQL> -- PASO: 31.4
+SQL> -- OBJETIVO: Extraer las 16 relaciones de claves foraneas.
+SQL> -- =====================================================
+SQL> 
+SQL> COLUMN tabla_origen FORMAT A25
+SQL> COLUMN columna_fk FORMAT A25
+SQL> COLUMN tabla_destino FORMAT A25
+SQL> COLUMN columna_pk FORMAT A25
+SQL> 
+SQL> SELECT
+  2      fk.table_name AS tabla_origen,
+  3      fkc.column_name AS columna_fk,
+  4      pk.table_name AS tabla_destino,
+  5      pkc.column_name AS columna_pk
+  6  FROM user_constraints fk
+  7  JOIN user_cons_columns fkc
+  8      ON fk.constraint_name = fkc.constraint_name
+  9  JOIN user_constraints pk
+ 10      ON fk.r_constraint_name = pk.constraint_name
+ 11  JOIN user_cons_columns pkc
+ 12      ON pk.constraint_name = pkc.constraint_name
+ 13     AND fkc.position = pkc.position
+ 14  WHERE fk.constraint_type = 'R'
+ 15  ORDER BY fk.table_name, fk.constraint_name, fkc.position;
+
+TABLA_ORIGEN              COLUMNA_FK                TABLA_DESTINO             COLUMNA_PK
+------------------------- ------------------------- ------------------------- -------------------------
+ASIGNACION_SOCIO          ID_EVENTO                 EVENTO                    ID_EVENTO
+ASIGNACION_SOCIO          ID_SOCIO                  SOCIO                     ID_SOCIO
+CANCION                   CODIGO_TIPO               TIPO_CANCION              CODIGO_TIPO
+CANCION_CD                ID_CANCION                CANCION                   ID_CANCION
+CANCION_CD                NUMERO_CD                 CD                        NUMERO_CD
+DJ                        ID_SOCIO                  SOCIO                     ID_SOCIO
+EVENTO                    ID_CASA                   CASA_PARTICULAR           ID_CASA
+EVENTO                    NUMERO_CLIENTE            CLIENTE                   NUMERO_CLIENTE
+EVENTO                    ID_ESPACIO                ESPACIO_PUBLICO           ID_ESPACIO
+EVENTO                    CODIGO_PAQUETE            PAQUETE                   CODIGO_PAQUETE
+EVENTO                    CODIGO_TEMA               TEMA                      CODIGO_TEMA
+GERENTE                   ID_SOCIO                  SOCIO                     ID_SOCIO
+LISTA_REPRODUCCION        ID_CANCION                CANCION                   ID_CANCION
+LISTA_REPRODUCCION        ID_EVENTO                 EVENTO                    ID_EVENTO
+ORGANIZADOR               ID_SOCIO                  SOCIO                     ID_SOCIO
+SOCIO                     ID_GERENTE                GERENTE                   ID_SOCIO
+
+16 filas seleccionadas.
+
+SQL> -- Finalizar la captura del archivo.
+SQL> SPOOL OFF

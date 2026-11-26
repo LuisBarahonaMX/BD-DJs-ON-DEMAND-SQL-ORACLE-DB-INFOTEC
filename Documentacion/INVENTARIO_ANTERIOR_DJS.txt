@@ -1,0 +1,58 @@
+├───Documentacion
+│       INVENTARIO_DJS.txt
+│       relaciones_ERD.txt
+│       Reporte_Tecnico_DJS.txt
+│
+├───Respaldos
+│   │   DJS_ON_DEMAND_20261126.dmp
+│   │   DJS_ON_DEMAND_20261126.log
+│   │
+│   └───Copia_SQL_CSV
+│       │   01B_claves_foraneas.sql
+│       │   01_creacion_tablas.sql
+│       │   03_vistas.sql
+│       │   04_triggers.sql
+│       │   05_auditorias.sql
+│       │
+│       └───Datos_CSV
+│               ASIGNACION_SOCIO.csv
+│               CANCION.csv
+│               CANCION_CD.csv
+│               CASA_PARTICULAR.csv
+│               CD.csv
+│               CLIENTE.csv
+│               DJ.csv
+│               ESPACIO_PUBLICO.csv
+│               EVENTO.csv
+│               GERENTE.csv
+│               LISTA_REPRODUCCION.csv
+│               ORGANIZADOR.csv
+│               PAQUETE.csv
+│               SOCIO.csv
+│               TEMA.csv
+│               TIPO_CANCION.csv
+│
+└───SQL
+    │   01B_claves_foraneas.sql
+    │   01_creacion_tablas.sql
+    │   03_vistas.sql
+    │   04_triggers.sql
+    │   05_auditorias.sql
+    │
+    └───Datos_CSV
+            ASIGNACION_SOCIO.csv
+            CANCION.csv
+            CANCION_CD.csv
+            CASA_PARTICULAR.csv
+            CD.csv
+            CLIENTE.csv
+            DJ.csv
+            ESPACIO_PUBLICO.csv
+            EVENTO.csv
+            GERENTE.csv
+            LISTA_REPRODUCCION.csv
+            ORGANIZADOR.csv
+            PAQUETE.csv
+            SOCIO.csv
+            TEMA.csv
+            TIPO_CANCION.csv

@@ -1,0 +1,80 @@
+# REPORTE TÉCNICO — DJs on Demand
+
+**Proyecto:** Diseño e implementación de una base de datos relacional
+
+**Sistema gestor:** Oracle AI Database 26ai Free
+
+**Esquema:** DJS_ON_DEMAND
+
+**Versión:** 1.0
+
+**Fecha de documentación:** 25 de noviembre de 2026
+
+## 1. Objetivo
+
+Diseñar, implementar y validar una base de datos relacional para administrar la información de una empresa dedicada a la organización de eventos musicales y contratación de DJs.
+
+El sistema permite registrar clientes, socios, DJs, organizadores, gerentes, eventos, espacios, paquetes de contratación, canciones, discos y listas de reproducción, manteniendo la integridad de las relaciones entre los datos.
+
+## 2. Entorno tecnológico
+
+La implementación se realizó utilizando Oracle AI Database 26ai Free, mediante SQL*Plus en la terminal CMD de Windows.
+
+Adicionalmente, se configuró Oracle SQL Developer para Visual Studio Code para consultar y administrar gráficamente los objetos del esquema.
+
+La conexión local utiliza el servicio FREEPDB1 y el puerto 1621.
+
+## 3. Metodología
+
+El desarrollo comprendió el análisis de requerimientos, identificación de entidades, definición de atributos, establecimiento de relaciones y transformación del modelo entidad-relación en un esquema relacional.
+
+Posteriormente, se crearon las tablas y sus restricciones, se incorporaron registros de prueba, se desarrollaron vistas SQL y se implementaron triggers para validar reglas de negocio.
+
+Finalmente, se realizaron consultas de auditoría y se extrajeron las definiciones de los objetos para su documentación.
+
+## 4. Estructura de la base de datos
+
+El modelo contiene 16 tablas relacionadas mediante 16 restricciones de clave foránea.
+
+Se implementó una estructura de supertipo y subtipos donde SOCIO almacena los atributos generales y DJ, ORGANIZADOR y GERENTE representan especializaciones.
+
+Las tablas ASIGNACION_SOCIO, LISTA_REPRODUCCION y CANCION_CD permiten representar relaciones entre entidades mediante claves compuestas.
+
+## 5. Integridad de los datos
+
+El esquema cuenta con:
+
+- 16 restricciones PRIMARY KEY.
+- 16 restricciones FOREIGN KEY.
+- 1 restricción UNIQUE.
+- 49 restricciones CHECK, incluidas las condiciones de obligatoriedad.
+- 3 triggers habilitados.
+
+Los triggers complementan la integridad declarativa mediante validaciones sobre los costos de eventos, rangos de paquetes y supervisión de socios.
+
+## 6. Resultados obtenidos
+
+La auditoría final confirmó:
+
+- 16 tablas.
+- 291 registros distribuidos entre las tablas.
+- 3 vistas SQL.
+- 3 triggers habilitados.
+- 16 relaciones de claves foráneas.
+- 0 objetos inválidos.
+
+Se registraron 12 eventos académicos simulados, con un valor contratado acumulado de $1,200,000 MXN y un promedio de $100,000 MXN por evento.
+
+Estos importes corresponden exclusivamente a datos de prueba, no a operaciones comerciales reales.
+
+## 7. Conclusiones
+
+El proyecto permitió aplicar los fundamentos del modelado entidad-relación, normalización funcional del diseño, claves primarias y foráneas, restricciones de integridad, consultas SQL, vistas y programación de triggers en Oracle.
+
+La implementación se encuentra operativa y las verificaciones realizadas confirman que los objetos del esquema son válidos.
+
+Se generaron archivos de definición SQL y exportaciones CSV con fines de documentación. Todavía queda pendiente verificar la reconstrucción del esquema en un entorno limpio y realizar el respaldo integral mediante Oracle Data Pump.
+
+## 8. Trabajo pendiente
+
+Completar y validar el respaldo del esquema y sus registros, comprobar que puede restaurarse y conservar las evidencias técnicas del proyecto junto con el diagrama entidad-relación y el diccionario de datos.

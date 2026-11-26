@@ -1,0 +1,40 @@
+PROYECTO: DJs on Demand 
+ESQUEMA: DJS_ON_DEMAND 
+BASE DE DATOS: Oracle AI Database 26ai 
+FECHA: 26/11/2026 
+ 
+=== ARCHIVOS SQL === 
+01B_claves_foraneas.sql
+01_creacion_tablas.sql
+03_vistas.sql
+04_triggers.sql
+05_auditorias.sql
+ 
+=== ARCHIVOS CSV === 
+ASIGNACION_SOCIO.csv
+CANCION.csv
+CANCION_CD.csv
+CASA_PARTICULAR.csv
+CD.csv
+CLIENTE.csv
+DJ.csv
+ESPACIO_PUBLICO.csv
+EVENTO.csv
+GERENTE.csv
+LISTA_REPRODUCCION.csv
+ORGANIZADOR.csv
+PAQUETE.csv
+SOCIO.csv
+TEMA.csv
+TIPO_CANCION.csv
+ 
+=== DOCUMENTACION === 
+INVENTARIO_DJS.txt
+relaciones_ERD.txt
+Reporte_Tecnico_DJS.txt
+ 
+=== ESTADO DE RESPALDO === 
+Scripts SQL: GENERADOS 
+Datos CSV: GENERADOS 
+Data Pump: PENDIENTE 
+Restauracion de prueba: PENDIENTE 

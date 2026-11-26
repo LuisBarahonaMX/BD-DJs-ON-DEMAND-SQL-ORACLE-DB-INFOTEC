@@ -1,0 +1,33 @@
+# =====================================================
+# PROYECTO: DJs on Demand
+# OBJETIVO: Excluir respaldos y datos sensibles.
+# =====================================================
+
+# Respaldos binarios de Oracle
+*.dmp
+*.DMP
+
+# Logs
+*.log
+
+# Configuracion local
+*.par
+tnsnames.ora
+sqlnet.ora
+oraaccess.xml
+
+# Credenciales
+.env
+.env.*
+*.key
+*.pem
+
+# Respaldos duplicados
+Respaldos/Copia_SQL_CSV/
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+.DS_Store
