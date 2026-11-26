@@ -1,3 +1,8 @@
+## DJs on Demand | Oracle Database 26ai
+
+<p align="center">
+  <img src="DJ.png" alt="DJs on Demand - Proyecto Oracle Database" width="850">
+</p>
 # DJs on Demand | Oracle Database 26ai
 
 Proyecto academico de diseno, implementacion y administracion
